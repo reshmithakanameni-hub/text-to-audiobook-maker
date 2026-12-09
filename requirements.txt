@@ -1,0 +1,4 @@
+nicegui>=3.0
+gTTS>=2.5
+pypdf>=4.0
+deep-translator>=1.11
